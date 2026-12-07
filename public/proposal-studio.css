@@ -1,0 +1,37 @@
+/* Proposal Studio redesign */
+.proposal-shell { display: grid; gap: 18px; }
+.proposal-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.proposal-progress { display: flex; gap: 6px; flex-wrap: wrap; }
+.proposal-step { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border: 1px solid #d8e2ee; border-radius: 999px; background: #f7fafd; color: #354a66; font: 600 11px Manrope, sans-serif; cursor: pointer; }
+.proposal-step.active { background: #12294a; color: #fff; border-color: #12294a; }
+.proposal-step.done { background: #e9f7f2; color: #17836d; border-color: #bfe7dc; }
+.proposal-step .num { display: inline-flex; width: 18px; height: 18px; border-radius: 50%; background: rgba(255,255,255,.25); align-items: center; justify-content: center; font-size: 10px; }
+.proposal-workspace { display: none; }
+.proposal-workspace.active { display: block; }
+.proposal-card { background: #fff; border: 1px solid #e3eaf3; border-radius: 12px; padding: 16px; box-shadow: 0 2px 8px rgba(16,43,82,.04); margin-bottom: 14px; }
+.proposal-card h3 { margin: 0 0 4px; font: 700 15px Manrope, sans-serif; color: #12294a; }
+.proposal-card p { margin: 0 0 12px; color: #5c6d82; font-size: 12px; }
+.proposal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.proposal-field { display: flex; flex-direction: column; gap: 4px; }
+.proposal-field label { font: 600 11px Manrope, sans-serif; color: #354a66; }
+.proposal-field input, .proposal-field textarea, .proposal-field select { border: 1px solid #d8e2ee; border-radius: 8px; padding: 8px 10px; font: 13px DM Sans, sans-serif; }
+.proposal-field textarea { min-height: 90px; resize: vertical; }
+.proposal-field.full { grid-column: 1 / -1; }
+.proposal-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.proposal-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font: 600 10px Manrope, sans-serif; }
+.badge-pass { background: #e9f7f2; color: #17836d; }
+.badge-warn { background: #fff6e6; color: #b26a00; }
+.badge-fail { background: #fdecec; color: #c0392b; }
+.badge-info { background: #eef3f9; color: #354a66; }
+.proposal-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.proposal-table th, .proposal-table td { border: 1px solid #d8e2ee; padding: 6px 8px; vertical-align: top; }
+.proposal-table th { background: #f2f6fb; font: 600 11px Manrope, sans-serif; }
+.proposal-table input, .proposal-table textarea { width: 100%; border: 1px solid #e3eaf3; border-radius: 6px; padding: 4px 6px; font-size: 12px; }
+.proposal-item { border: 1px solid #e3eaf3; border-radius: 10px; padding: 12px; margin-bottom: 10px; background: #fbfdff; }
+.proposal-item-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.proposal-item-head strong { font: 600 13px Manrope, sans-serif; color: #12294a; }
+.proposal-transforms { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.proposal-transforms button { padding: 4px 8px; font-size: 11px; border-radius: 6px; border: 1px solid #d8e2ee; background: #fff; cursor: pointer; }
+.proposal-report { background: #f7fafd; border: 1px solid #d8e2ee; border-radius: 8px; padding: 10px; font-size: 12px; white-space: pre-wrap; }
+.proposal-note { font-size: 11px; color: #6a798c; margin-top: 6px; }
+@media (max-width: 720px) { .proposal-grid { grid-template-columns: 1fr; } }

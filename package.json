@@ -1,0 +1,12 @@
+{
+  "name": "global-ngo-grants-writer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --config wrangler.jsonc --port 8787",
+    "deploy": "wrangler deploy --config wrangler.jsonc"
+  },
+  "devDependencies": {
+    "wrangler": "^4.70.0"
+  }
+}

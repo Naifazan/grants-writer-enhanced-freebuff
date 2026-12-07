@@ -1,0 +1,62 @@
+{
+  "source": "User-provided Whop dashboard activity export",
+  "source_event_window_utc": {
+    "start": "2026-11-14T16:05:50Z",
+    "end": "2026-11-14T17:42:11Z",
+    "total_events": 52,
+    "event_counts": {
+      "page.dashboard.view": 39,
+      "page.store.view": 11,
+      "page.product.view": 2
+    }
+  },
+  "business": {
+    "id": "biz_FwqIBCAkzDJP9g",
+    "title": "Global-ngo-grants-writer",
+    "storefront_slug": "global-ngo-grants-writer-033f",
+    "storefront_url": "https://whop.com/global-ngo-grants-writer-033f/",
+    "dashboard_url": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/",
+    "logo_url": "https://assets-2-prod.whop.com/public/uploads/2026-10-22/c9fab676-a585-4a79-8d2e-ba6973afcac7/image.png"
+  },
+  "website_builder_record": {
+    "id": "app_PaQlREnte56aoR",
+    "editor_url": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/websites/app_PaQlREnte56aoR?tab=edit&device=desktop&version=preview",
+    "note": "The identifier is observed in the Websites editor path. The export does not establish that it is a Developer OAuth application."
+  },
+  "observed_dashboard_pages": {
+    "developer": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/developer/",
+    "webhooks": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/developer/webhooks/",
+    "api_logs": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/developer/api-logs",
+    "developer_apps": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/developer/apps/",
+    "app_store": "https://whop.com/dashboard/biz_FwqIBCAkzDJP9g/app-store/"
+  },
+  "observed_public_product_pages": [
+    {
+      "product_id": "prod_JIu9Z9616KoKD",
+      "title": "Global NGO Grants Writer: Starter",
+      "url": "https://whop.com/global-ngo-grants-writer-033f/products/ngo-grants-starter/"
+    },
+    {
+      "product_id": "prod_D9O23bNE5NM1G",
+      "title": "Grant Writing for Global NGOs",
+      "url": "https://whop.com/global-ngo-grants-writer-033f/products/grants-b7/"
+    }
+  ],
+  "not_provided_or_not_confirmed_by_this_export": [
+    "Company API key or secret",
+    "Developer OAuth client ID and client secret",
+    "Checkout plan IDs",
+    "Webhook signing secret and configured endpoint",
+    "Successful payment or membership webhook events",
+    "Application hosting project authorization"
+  ],
+  "observed_checkout_reference": {
+    "plan_id": "plan_Oc84DUr4Hn2Gc",
+    "dashboard_business_id": "biz_i4pajUuqhCtNQM",
+    "dashboard_url": "https://whop.com/dashboard/biz_i4pajUuqhCtNQM/links/checkout/plan_Oc84DUr4Hn2Gc/",
+    "event_time_utc": "2026-11-06T17:24:42Z",
+    "source": "User-provided Whop page-navigation event; recorded as the referrer URL for a visit to the Global NGO Grants Writer Developer page.",
+    "mapping_status": "unverified_business_mismatch",
+    "note": "The referrer URL contains business ID biz_i4pajUuqhCtNQM, which differs from the Global NGO Grants Writer business ID biz_FwqIBCAkzDJP9g. Do not attach this plan to Global NGO Grants Writer until verified in the correct business dashboard."
+  }
+}

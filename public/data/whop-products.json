@@ -1,0 +1,11 @@
+{
+  "source": "User-provided Whop product export CSV",
+  "business": {"title": "Global-ngo-grants-writer", "route": "global-ngo-grants-writer-033f", "id": "biz_FwqIBCAkzDJP9g"},
+  "products": [
+    {"id":"prod_Ix8KCz7JcJaJj","title":"NGOs Grants Writer","route":"ngos-grants-writer","visibility":"visible","billing_type":"renewal","billing_period_days":30,"initial_price_usd":0,"renewal_price_usd":19.99,"trial_period_days":7,"description":"grants writer","member_count":0},
+    {"id":"prod_yIuBqkEBtmzJi","title":"Global NGO Grants Writer: Pro","route":"ngo-grants-pro","visibility":"visible","billing_type":"renewal","billing_period_days":30,"initial_price_usd":0,"renewal_price_usd":29,"trial_period_days":7,"description":"1,500 AI credits a month and unlimited saved projects online. Everything in Starter, with room for full Review and improve passes on every proposal.","member_count":0},
+    {"id":"prod_JIu9Z9616KoKD","title":"Global NGO Grants Writer: Starter","route":"ngo-grants-starter","visibility":"visible","billing_type":"renewal","billing_period_days":30,"initial_price_usd":0,"renewal_price_usd":19.99,"trial_period_days":7,"description":"300 AI credits a month and up to 3 saved projects online. Funder search, drafting, quality checks and Word/PDF export.","member_count":0},
+    {"id":"prod_bTbYoAK7w15M1","title":"Website","route":"website-0d-db7d","visibility":"visible","billing_type":"one_time","billing_period_days":null,"initial_price_usd":0,"renewal_price_usd":0,"trial_period_days":0,"description":"","member_count":1},
+    {"id":"prod_D9O23bNE5NM1G","title":"Grant Writing for Global NGOs","route":"grants-b7","visibility":"visible","billing_type":"renewal","billing_period_days":30,"initial_price_usd":1,"renewal_price_usd":29.99,"trial_period_days":7,"description":"Existing listing description says the resource includes a grant database, advanced filters, direct application links, email alerts and downloadable tracking templates. Its 500+ active-opportunity and weekly-update claim has not been independently verified.","member_count":0}
+  ]
+}

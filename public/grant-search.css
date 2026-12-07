@@ -1,0 +1,74 @@
+/* Grant Search reform styles */
+.gs-hero { margin: 12px 0 16px; }
+.gs-search-row { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #d9e2f0; border-radius: 12px; padding: 8px 12px; }
+.gs-search-row .search-symbol { color: #5a6f8f; font-size: 16px; }
+.gs-search-row input { flex: 1; border: none; outline: none; font-size: 14px; background: transparent; }
+.gs-toggle { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #354a66; white-space: nowrap; }
+
+.gs-layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .gs-layout { grid-template-columns: 1fr; } }
+
+.gs-filters { background: #fff; border: 1px solid #d9e2f0; border-radius: 12px; padding: 14px; max-height: 80vh; overflow-y: auto; position: sticky; top: 12px; }
+.gs-filter-group { margin-bottom: 12px; }
+.gs-filter-title { font-size: 11px; font-weight: 700; color: #102b52; text-transform: uppercase; letter-spacing: .4px; margin-bottom: 6px; }
+.gs-multiselect { width: 100%; border: 1px solid #d9e2f0; border-radius: 8px; padding: 4px; font-size: 12px; background: #f7faff; }
+.gs-range-row { display: flex; gap: 6px; }
+.gs-check-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.gs-check { font-size: 12px; color: #354a66; display: flex; align-items: center; gap: 4px; }
+.gs-filter-actions { margin-top: 8px; }
+
+.gs-results { min-width: 0; }
+.gs-results-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.gs-view-toggle { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.gs-card { background: #fff; border: 1px solid #d9e2f0; border-radius: 12px; padding: 14px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(16,43,82,.04); }
+.gs-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; flex-wrap: wrap; gap: 6px; }
+.gs-card-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.gs-card-title { margin: 4px 0 6px; font-size: 15px; font-weight: 700; color: #102b52; cursor: pointer; }
+.gs-card-title:hover { text-decoration: underline; }
+.gs-card-desc { font-size: 12px; color: #4a5d7a; margin: 0 0 8px; }
+.gs-card-meta { display: flex; gap: 16px; margin: 8px 0; flex-wrap: wrap; }
+.gs-meta-label { display: block; font-size: 10px; color: #7a8fae; text-transform: uppercase; letter-spacing: .3px; }
+.gs-card-meta strong { font-size: 13px; color: #102b52; }
+.gs-card-actions { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 6px; }
+.gs-card-foot { font-size: 10px; margin-top: 6px; }
+
+.status-pill { padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 700; }
+.status-open { background: #e6f7f2; color: #17836d; }
+.status-upcoming { background: #fff4e0; color: #b36a00; }
+.status-closed { background: #fde8e8; color: #b03030; }
+
+.elig-pill { padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 700; }
+.elig-eligible { background: #e6f7f2; color: #17836d; }
+.elig-ineligible { background: #fde8e8; color: #b03030; }
+.elig-review { background: #eef2fa; color: #35508a; }
+
+/* modal */
+.gs-modal { position: fixed; inset: 0; z-index: 1000; }
+.gs-modal[hidden] { display: none; }
+.gs-modal-backdrop { position: absolute; inset: 0; background: rgba(10,20,40,.45); }
+.gs-modal-panel { position: relative; max-width: 820px; margin: 40px auto; background: #fff; border-radius: 14px; max-height: 85vh; overflow-y: auto; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.gs-modal-head { display: flex; justify-content: space-between; align-items: flex-start; padding: 18px 20px; border-bottom: 1px solid #e6ecf5; position: sticky; top: 0; background: #fff; }
+.gs-modal-body { padding: 18px 20px; }
+.gs-modal-body h4 { margin: 14px 0 6px; font-size: 13px; color: #102b52; }
+.gs-modal-body p { font-size: 13px; color: #354a66; line-height: 1.5; }
+.gs-modal-foot { display: flex; gap: 8px; flex-wrap: wrap; padding: 14px 20px; border-top: 1px solid #e6ecf5; position: sticky; bottom: 0; background: #fff; }
+.gs-detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+@media (max-width: 600px) { .gs-detail-grid { grid-template-columns: 1fr 1fr; } }
+.gs-factor-list { font-size: 12px; color: #354a66; padding-left: 18px; }
+.gs-factor-list li { margin-bottom: 4px; }
+.gs-analysis-pre { white-space: pre-wrap; font-size: 12px; color: #354a66; line-height: 1.5; background: #f7faff; padding: 12px; border-radius: 8px; }
+
+.gs-saved-list { display: flex; flex-direction: column; gap: 8px; }
+.gs-saved-row { display: flex; justify-content: space-between; align-items: center; background: #fff; border: 1px solid #d9e2f0; border-radius: 10px; padding: 10px 12px; flex-wrap: wrap; gap: 8px; }
+.gs-saved-row strong { display: block; font-size: 13px; color: #102b52; }
+.gs-saved-row .muted { font-size: 11px; }
+.gs-saved-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* dropdown filters */
+.gs-dropdown { position: relative; margin-bottom: 4px; }
+.gs-dropdown-btn { width: 100%; text-align: left; padding: 6px 10px; border: 1px solid #d9e2f0; border-radius: 8px; background: #f7faff; font-size: 12px; color: #102b52; cursor: pointer; }
+.gs-dropdown-btn:hover { background: #eef3fb; }
+.gs-dropdown-panel { position: absolute; top: 100%; left: 0; right: 0; z-index: 50; background: #fff; border: 1px solid #d9e2f0; border-radius: 8px; padding: 6px; max-height: 220px; overflow-y: auto; box-shadow: 0 8px 24px rgba(16,43,82,.12); }
+.gs-dropdown-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #354a66; padding: 3px 4px; cursor: pointer; }
+.gs-dropdown-item:hover { background: #f7faff; border-radius: 4px; }

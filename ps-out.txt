@@ -1,0 +1,24 @@
+BTN HTMLButtonElement {
+  Symbol(SameObject caches): [Object: null prototype] { dataset: DOMStringMap {} }
+}
+ACTIVEHOST 
+  <div class="proposal-card">
+    <h3>Budget &amp; MEAL</h3>
+    <p>Interconnected modules: logframe, indicators, activity-based budget, narrative. All calculations are deterministic.</p>
+    <div cl
+ROW HTMLTableRowElement {}
+{
+  "steps": [
+    "1Grant",
+    "2Eligibility",
+    "3Structure",
+    "4Development",
+    "5Budget & MEAL",
+    "6Review & Export"
+  ],
+  "workspaces": 6,
+  "structureCount": 3,
+  "budgetTotal": "Total: USD 2000.00",
+  "draftHas": "# Child wellbeing call\n\n## Donor and call details\n- Donor: U",
+  "errors": []
+}
